@@ -1,0 +1,7 @@
+r3 : Nat
+r3 = match Optional.Some true with
+  Optional.Some true -> 1
+  Optional.Some false -> 0
+  Optional.None -> bug "unexpected"
+
+

@@ -1,0 +1,8 @@
+structural type Choice = First | Second
+structural type Wrapper = Wrapper Choice
+
+broken = match Wrapper.Wrapper Choice.Second with
+    Wrapper.Wrapper Choice.First -> true
+    _ -> false
+
+> broken

@@ -1,0 +1,69 @@
+name: unison-merge
+github: unisonweb/unison
+copyright: Copyright (C) 2013-2018 Unison Computing, PBC and contributors
+
+ghc-options: -Wall
+
+dependencies:
+  - base
+  - containers
+  - deepseq
+  - lens
+  - nonempty-containers
+  - semialign
+  - semigroups
+  - text
+  - these
+  - transformers
+  - unison-core
+  - unison-core1
+  - unison-hash
+  - unison-parser-typechecker
+  - unison-prelude
+  - unison-pretty-printer
+  - unison-syntax
+  - unison-util-bytes
+  - unison-util-relation
+  - witch
+  - witherable
+
+library:
+  source-dirs: src
+  when:
+    - condition: false
+      other-modules: Paths_unison_merge
+
+default-extensions:
+  - ApplicativeDo
+  - BangPatterns
+  - BlockArguments
+  - DeriveAnyClass
+  - DeriveFunctor
+  - DeriveFoldable
+  - DeriveTraversable
+  - DeriveGeneric
+  - DerivingStrategies
+  - DerivingVia
+  - DoAndIfThenElse
+  - DuplicateRecordFields
+  - FlexibleContexts
+  - FlexibleInstances
+  - GADTs
+  - GeneralizedNewtypeDeriving
+  - ImportQualifiedPost
+  - InstanceSigs
+  - LambdaCase
+  - MultiParamTypeClasses
+  - MultiWayIf
+  - NamedFieldPuns
+  - NumericUnderscores
+  - OverloadedLabels
+  - OverloadedRecordDot
+  - OverloadedStrings
+  - PatternSynonyms
+  - QuantifiedConstraints
+  - RankNTypes
+  - ScopedTypeVariables
+  - TupleSections
+  - TypeApplications
+  - ViewPatterns

@@ -1,0 +1,60 @@
+<!-- https://github.com/unisonweb/unison/issues/4997 -->
+
+# Delete namespace dependents check
+
+This is a regression test, previously `delete.namespace` allowed a delete as long as the deletions had a name *anywhere* in your codebase, it should only check the current project branch.
+
+``` ucm :hide
+> builtins.merge
+```
+
+``` unison
+sub.dependency = 123
+
+dependent = dependency + 99
+```
+
+``` ucm :added-by-ucm
+  Loading changes detected in scratch.u.
+
+  + dependent      : Nat
+  + sub.dependency : Nat
+
+  Run `update` to apply these changes to your codebase.
+```
+
+``` ucm :error
+> add
+
+  Okay, I'm searching the branch for code that needs to be
+  updated...
+
+  Done.
+
+> branch /new
+
+  Done. I've created the new branch based off of main.
+
+  Tip: To merge your work back into the main branch, first
+       `switch /main` then `merge /new`.
+
+> delete.namespace sub
+
+  ⚠️
+
+  I didn't delete the namespace because the following
+  definitions are still in use.
+
+  Dependency   Referenced In
+  dependency   1. dependent
+
+  If you want to proceed anyways and leave those definitions
+  without names, use delete.namespace.force
+
+> view dependent
+
+  dependent : Nat
+  dependent =
+    use Nat +
+    dependency + 99
+```

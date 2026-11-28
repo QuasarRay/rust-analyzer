@@ -1,0 +1,70 @@
+cabal-version: 1.12
+
+-- This file has been generated from package.yaml by hpack version 0.38.1.
+--
+-- see: https://github.com/sol/hpack
+
+name:           unison-core
+version:        0.0.0
+homepage:       https://github.com/unisonweb/unison#readme
+bug-reports:    https://github.com/unisonweb/unison/issues
+build-type:     Simple
+
+source-repository head
+  type: git
+  location: https://github.com/unisonweb/unison
+
+library
+  exposed-modules:
+      U.Codebase.HashTags
+      U.Codebase.Reference
+      U.Core.ABT
+      U.Core.ABT.Var
+      Unison.Core.Project
+      Unison.NameSegment
+      Unison.NameSegment.Internal
+      Unison.OrBuiltin
+      Unison.ShortHash
+      Unison.Util.Alphabetical
+  hs-source-dirs:
+      ./
+  default-extensions:
+      ApplicativeDo
+      BangPatterns
+      BlockArguments
+      DeriveAnyClass
+      DeriveFunctor
+      DeriveGeneric
+      DeriveTraversable
+      DerivingStrategies
+      DerivingVia
+      DoAndIfThenElse
+      FlexibleContexts
+      FlexibleInstances
+      GeneralizedNewtypeDeriving
+      ImportQualifiedPost
+      LambdaCase
+      MultiParamTypeClasses
+      NamedFieldPuns
+      OverloadedStrings
+      PatternSynonyms
+      QuantifiedConstraints
+      RankNTypes
+      ScopedTypeVariables
+      StandaloneDeriving
+      TupleSections
+      TypeApplications
+      ViewPatterns
+  build-depends:
+      base
+    , containers
+    , deepseq
+    , lens
+    , mtl
+    , recover-rtti
+    , rfc5051
+    , text
+    , unison-hash
+    , unison-prelude
+    , unison-util-recursion
+  default-language: Haskell2010

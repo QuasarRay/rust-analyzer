@@ -1,0 +1,72 @@
+name: unison-util-bytes
+github: unisonweb/unison
+copyright: Copyright (C) 2013-2022 Unison Computing, PBC and contributors
+
+ghc-options: -Wall
+
+library:
+  source-dirs: src
+  when:
+    - condition: false
+      other-modules: Paths_unison_util_bytes
+
+  dependencies:
+    - base
+    - basement
+    - bytestring
+    - deepseq
+    - memory
+    - murmur-hash
+    - primitive
+    - stringsearch
+    - text
+    - unison-prelude
+    - unison-util-rope
+    - zlib
+    - zstd
+
+tests:
+  util-bytes-tests:
+    when:
+      - condition: false
+        other-modules: Paths_unison_util_bytes
+    dependencies:
+      - base
+      - bytestring
+      - code-page
+      - easytest
+      - unison-prelude
+      - unison-util-bytes
+    main: Main.hs
+    source-dirs: test
+
+default-extensions:
+  - ApplicativeDo
+  - BangPatterns
+  - BlockArguments
+  - DeriveAnyClass
+  - DeriveFoldable
+  - DeriveFunctor
+  - DeriveGeneric
+  - DeriveTraversable
+  - DerivingStrategies
+  - DerivingVia
+  - DoAndIfThenElse
+  - DuplicateRecordFields
+  - FlexibleContexts
+  - FlexibleInstances
+  - FunctionalDependencies
+  - GeneralizedNewtypeDeriving
+  - ImportQualifiedPost
+  - LambdaCase
+  - MultiParamTypeClasses
+  - NamedFieldPuns
+  - OverloadedStrings
+  - PatternSynonyms
+  - RankNTypes
+  - ScopedTypeVariables
+  - StandaloneDeriving
+  - TupleSections
+  - TypeApplications
+  - TypeFamilies
+  - ViewPatterns

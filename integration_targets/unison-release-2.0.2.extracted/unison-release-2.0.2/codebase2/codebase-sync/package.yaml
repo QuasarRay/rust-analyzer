@@ -1,0 +1,11 @@
+name: unison-codebase-sync
+github: unisonweb/unison
+
+library:
+  source-dirs: .
+  when:
+    - condition: false
+      other-modules: Paths_unison_codebase_sync
+
+dependencies:
+  - base
