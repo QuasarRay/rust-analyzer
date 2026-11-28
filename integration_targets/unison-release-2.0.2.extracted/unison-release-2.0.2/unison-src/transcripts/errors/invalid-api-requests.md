@@ -1,3 +1,0 @@
-``` api
-DELETE /something/important
-```

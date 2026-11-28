@@ -1,7 +1,0 @@
-structural type Foo = Foo
-structural type Bar = Bar
-
-x : Foo
-x = Bar.Bar
-
-x

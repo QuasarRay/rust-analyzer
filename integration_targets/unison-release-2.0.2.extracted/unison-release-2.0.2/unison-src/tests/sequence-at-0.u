@@ -1,3 +1,0 @@
-> match at 0 [100] with
-  Optional.Some _ -> "Hooray!"
-  Optional.None -> bug "unexpected"
